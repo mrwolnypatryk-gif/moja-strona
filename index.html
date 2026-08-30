@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+<title>Moja pierwsza strona internetowa</title>   
+<style>
+.omnie {
+    background-color: lightblue;
+    border: 2px solid black;
+    padding: 20px;
+    border-radius: 10px;
+    margin: 20px auto;
+    text-align: center;
+    font-size: 20px;
+    font-weight: bold;
+    width: 80%;
+    margin-bottom: 40px;
+    border-bottom: 2px solid #8a2be2;
+    padding-bottom: 20px;
+} 
+body {
+    background-color: #f2f2f2;
+    font-family: arial, sans-serif;
+    padding: 20px;
+}
+.omnie h2 {
+    font-size: 30px;
+    color: #8a2be2;
+} 
+.omnie p {
+    font-size: 18px;
+    font-weight: normal;
+    margin-top: 10px;
+}  
+h1 {
+    text-align: center;
+    font-size: 40px;
+    color:#8a2be2; 
+    margin-bottom: 40px;
+}
+p {
+    color:darkgrey;
+}
+.przycisk {
+    background-color: black;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    transition: 1s;
+    width: 300px;
+    height: 50px;
+    text-align: center;
+    line-height: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 20px gray;
+    margin: 20px auto;
+    display: block;
+
+}
+.przycisk:hover {
+    background-color: gray;
+    transform: scale(1,1);
+    opacity: 0.8;
+}
+.elementy {
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    flex-direction: row;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.karta {
+    background-color: #e8f0fe;
+    padding: 25px;
+    border-radius: 20px;
+    border: 4px dashed #8a2be2;
+    box-shadow: 0 4px 10px gray;
+    width: 350px;
+    transition: 0.3s;
+    text-align: center;
+    cursor: pointer;
+    min-height: 180px;
+    user-select: none;
+}
+
+.elementy h3 {
+    color: #8a2be2;
+    margin-top: 0;
+    margin-bottom: 10px;
+    font-size: 24px;
+    text-shadow: 1px 1px 2px gray;
+}
+.elementy p:hover {
+    transform: scale(1.05);
+}
+.karta:hover {
+    transform: translateY(-5px);
+}
+.karta p {
+    font-size: 18px;
+    font-weight: normal;
+    color: #333333;
+    margin-bottom: 20px;
+}
+.link-karty {
+    display: inline-block;
+    padding: 12px 25px;
+    background-color: #8a2be2;
+    color: white;
+    text-decoration: none;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px gray;
+    transition: 0.3s;
+}
+.link-karty:hover {
+    background-color: #6a1bb1;
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px gray;
+}
+.moj-obrazek {
+    display: block;
+    margin: 40px auto;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px gray;
+}
+.moj-obrazek:hover {
+    transform: scale(1.05);
+    transition: 0.3s;
+}
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 0 auto 40px auto;
+    background-color: white;
+    padding: 18px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px #cccccc;
+    border: 1px solid #dddddd;
+    max-width: 800px;
+    
+}
+nav a {
+    color: #8a2be2;
+    text-decoration: none;
+    font-size: 18px;
+    transition: 0.3s;
+    display: inline-block;
+}
+nav a:hover {
+    color: #8a2be2;
+    transform: scale(1.05);
+}
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        align-items: center;
+    }
+    .karta {
+        width: 100%;
+        max-width: 350px;
+        }
+    }
+    main {
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+    }
+}
+</style> 
+
+</head>
+
+<body>
+    <nav>
+      <a href="#">Strona główna</a>
+    <a href="#">O mnie</a>
+    <a href="#">Kontakt</a>
+    </nav>
+    <main>
+<h1>Moja pierwsza strona</h1>
+<p>To jest moja pierwsza strona internetowa.</p>
+<p>Uczę się tworzyć strony internetowe</p>
+<a class="przycisk" href="https://www.youtube.com/@mrwolnypatryk9431">Mój youtube</a>
+<img class="moj-obrazek" src="obrazek.png">
+<div class=omnie>
+    <h2>O mnie</h2>
+    <p>Mam na imie Patryk i uczę się tworzyć strony </p>
+</div>
+<div class="elementy">
+
+    <div class="karta">
+        <h3>Druga Sekcja</h3>
+        <p>To jest moja druga sekcja</p>
+        <a class="link-karty" href="https://www.youtube.com/" target="_blank">YouTube</a>
+    </div>
+
+    <div class="karta">
+        <h3>Trzeci element</h3>
+        <p>A to jest trzeci element</p>
+        <a class="link-karty" href="https://www.google.com/" target="_blank">Google</a>
+    </div>
+
+    <div class="karta">
+        <h3>Czwarty element</h3>
+        <p>A to jest czwarty element</p>
+        <a class="link-karty" href="https://www.tiktok.com/" target="_blank">TikTok</a>
+    </div>
+
+</div>
+</main>
+<script src="script.js"></script>
+</body>
+
+</html>
